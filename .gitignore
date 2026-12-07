@@ -1,0 +1,30 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+.aws/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local/editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Old backup scripts
+*_old*
+*.bak
+*.backup
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
